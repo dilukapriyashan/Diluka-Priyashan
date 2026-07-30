@@ -1,1 +1,30 @@
-# Diluka-Priyashan
+# Hi there, I'm Diluka Priyashan 👋
+
+<p align="center">
+  <img width="800" height="600" alt="developer-avatar" src="https://github.com/user-attachments/assets/398c969a-a8f5-46dc-950f-65e7c93e1495" />
+</p>
+
+<p align="center">
+  <h3>🚀 Full Stack Developer & UI/UX Engineer</h3>
+  <p>Software Technology Undergraduate bridging the gap between intuitive design and scalable code.</p>
+</p>
+
+---
+
+### 🎨 Design & 💻 Tech Stack
+
+*UI/UX & Prototyping:*
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+*Frontend Engineering:*
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+*Database & Tools:*
+![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
