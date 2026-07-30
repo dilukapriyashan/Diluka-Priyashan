@@ -14,8 +14,6 @@
 
 ### 🎨 Design & 💻 Tech Stack
 
-### 🎨 Design & 💻 Tech Stack
-
 *UI/UX & Prototyping:*
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
