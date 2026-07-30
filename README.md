@@ -5,7 +5,7 @@
   <h3>🚀 Full Stack Developer & UI/UX Engineer</h3>
   <p>Software Technology Undergraduate bridging the gap between intuitive design and scalable code.</p>
 </p>
-
+<br>
 <p align="center">
   <img width="800" height="600" alt="developer-avatar" src="https://github.com/user-attachments/assets/398c969a-a8f5-46dc-950f-65e7c93e1495" />
 </p>
